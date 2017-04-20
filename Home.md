@@ -12,5 +12,5 @@
 
     `git rm -fr pear/facebook-php-sdk/`
     `git rm .gitmodules`
-    `git commit -m "Remove submodule" -a`
+    `git commit -m "Remove submodule" -a   (-a會刪光sub)`
     `vi .git/config # 移除 facebook-php-sdk 那兩行`
